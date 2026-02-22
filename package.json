@@ -1,0 +1,25 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "jiti src/index.ts"
+  },
+  "dependencies": {
+    "@sapphire/framework": "^5.5.0",
+    "@sapphire/plugin-logger": "^4.1.0",
+    "discord-api-types": "^0.38.38",
+    "discord.js": "^14.25.1",
+    "jiti": "^2.6.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.2",
+    "@tsconfig/node24": "^24.0.4",
+    "@types/node": "^25.2.2",
+    "eslint": "^9.39.2",
+    "lefthook": "^2.1.1",
+    "prettier": "^3.8.1",
+    "prettier-plugin-organize-imports": "^4.3.0",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.53.0"
+  }
+}
